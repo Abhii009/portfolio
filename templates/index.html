@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technical Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css?family=Tomorrow:400,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- matrix background canvas -->
+    <canvas id="matrix-bg"></canvas>
+
+
+    <!-- reels jesa scroll container -->
+    <main class="portfolio-container">
+        
+        <!-- section 1 Home or profile  -->
+        <section class="section">
+            <div class="glass-panel">
+                <!-- Apni profile image -->
+                <img src="{{ url_for('static', filename='profile.jpg') }}" alt="Profile" class="profile-image">
+                <h1 class="stylish-name">Abhishek Pareta</h1>
+                <p class="subtitle">AI/ML Engineer and Data Science Learner</p>
+                <button class="btn-neon" data-text="Get Started_">Get Started_</button>
+            </div>
+        </section>
+
+        <!-- section 2: coding details-->
+        <section class="section">
+            <div class="glass-panel">
+                <h2>मेरी डिटेल्स</h2>
+                <p>i have a lots of experience in Python and machine learning</p>
+                <div class="terminal-window">
+<pre><code># My Python Skills
+class Developer:
+    def __init__(self):
+        self.skills = ["Python", "Flask", "HTML/CSS"]
+    
+    def status(self):
+        return "Always Coding..."
+</code></pre>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
